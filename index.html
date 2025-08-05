@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Камень ножницы бумага</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <audio id="winAudio">
+      <source src="audio/win.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="loseAudio">
+      <source src="audio/lose.mp3" type="audio/mpeg" />
+    </audio>
+    <audio id="drawAudio">
+      <source src="audio/draw.mp3" type="audio/mpeg" />
+    </audio>
+    <h1>игра камень ножницы бумага</h1>
+    <div class="result-modal" id="resultModal"></div>
+    <div class="mainConteiner">
+      <div class="botChoise" id="botChoice">
+        <p>выбор компьютера:</p>
+        <div class="botChoiseWindow" id="botChoiseWindow"></div>
+      </div>
+      <img src="image.png" class="VS" alt="" />
+      <div class="playerChoise">
+        <p>ваш выбор:</p>
+        <div class="playerChoiseWindow" id="playerChoiseWindow"></div>
+        <div class="buttonConteiner" id="buttonContainer">
+          <button class="btn" onclick="play('🪨')">🪨</button>
+          <button class="btn" onclick="play('✂️')">✂️</button>
+          <button class="btn" onclick="play('📄')">📄</button>
+        </div>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
