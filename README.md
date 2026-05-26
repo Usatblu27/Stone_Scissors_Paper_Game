@@ -1,1 +1,1 @@
-# Stone_Scissors_Paper_Game
+# stone-scissors-paper-game
